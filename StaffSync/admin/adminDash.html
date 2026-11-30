@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body style="visibility:hidden">
+    <label >
+        <input type="checkbox" id="check">
+        <div class="toggle" class="toggle">
+            <span class="top_line common"></span>
+            <span class="middle_line common"></span>
+            <span class="bottom_line common"></span>
+        </div>
+        <div class="sidebar">
+            <div class="logo"><a href="#" target="_self"><img src="../images/StaffSync Logo.png" alt="StaffSync" title="StaffSync " width="260"></a></div>
+            <ul>
+                <li><a href="../admin/adminDash.html" class="home-link">Home</a></li>
+                <li><a href="../applicants/applicants.html" class="nav-link">Applicants</a></li>
+                <li><a href="#" class="nav-link">Employees</a></li>
+                <li><a href="#" class="nav-link">Deployed Applicants</a></li>
+                <li><a href="#" class="nav-link">Active Job Vacancies</a></li>  
+                <li><a href="#" class="nav-link">Applications</a></li>
+                <li><a href="#" class="nav-link">Register an Account</a></li>
+                <li><a href="logout.php" class="nav-link">Log out</a></li>
+            </ul>
+        </div>
+    </label>
+    <div class="boxes">
+        <div class="square1"><h1>Applicants</h1><p class="count" data-stat="applicants">–</p></div>
+        <div class="square2"><h1>Employees</h1><p class="count" data-stat="employees">–</p></div>
+        <div class="square3"><h1>Deployed Applicants</h1><p class="count" data-stat="deployed">–</p></div>
+        <div class="square4"><h1>Active Job Vacancies</h1><p class="count" data-stat="vacancies">–</p></div>
+        <div class="square5"><h1>Pending Applications</h1><p class="count" data-stat="pending">–</p></div>
+        <div class="square6"><h1>Deployed Applicants</h1><p class="count" data-stat="deployed">–</p></div>
+    </div>
+    <div class="interviewbox">
+        <h2>Upcoming Interview</h2>
+        <div id="interviewList">Loading…</div>
+    </div>
+    <script src="admin.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+

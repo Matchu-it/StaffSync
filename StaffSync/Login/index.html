@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StaffSync | Find · Hire · Grow</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="view view-login" id="loginView">
+
+    <section class="hero">
+      <h1>We See Potential<br>Behind Every Profile</h1>
+
+      <!-- CHANGED: both pills now sit under the heading -->
+      <div class="hero-actions">
+        <a href="#" class="job-pill">I’m looking for a job</a>
+        <a href="#" class="job-pill partner-pill">I’m looking for a partner</a>
+      </div>
+    </section>
+
+    <section class="login-side">
+      <nav class="nav" aria-label="Main">
+        <a href="#" class="nav-link is-active">Home</a>
+        <a href="#" class="nav-link">About</a>
+        <a href="#" class="nav-link">Jobs</a>
+        <a href="#" class="nav-link">Contacts</a>
+      </nav>
+
+      <!-- REMOVED: the job-pill link moved to the hero section -->
+
+      <div class="card card-login">
+        <div class="logo">
+          <img src="../images/StaffSync Logo.png" alt="StaffSync - Find, Hire, Grow" class="logo-img">
+        </div>
+
+        <form id="loginForm" novalidate>
+          <div class="field">
+            <i class="fa-regular fa-envelope field-icon"></i>
+            <input type="text" id="loginUser" name="user" placeholder="Email/Username" autocomplete="username">
+            <button type="button" class="clear-btn" aria-label="Clear field">
+              <i class="fa-regular fa-circle-xmark"></i>
+            </button>
+          </div>
+          <p class="error" data-for="loginUser"></p>
+
+          <div class="field">
+            <i class="fa-solid fa-hand field-icon"></i>
+            <input type="password" id="loginPass" name="password" placeholder="Password" autocomplete="current-password">
+            <button type="button" class="toggle-pass" aria-label="Show password">
+              <i class="fa-regular fa-eye"></i>
+            </button>
+            <button type="button" class="clear-btn" aria-label="Clear field">
+              <i class="fa-regular fa-circle-xmark"></i>
+            </button>
+          </div>
+          <p class="error" data-for="loginPass"></p>
+
+          <a href="#" class="forgot">FORGOT PASSWORD</a>
+
+          <div class="actions">
+            <button type="submit" class="btn">Login</button>
+          </div>
+
+          <p class="form-msg" id="loginMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- NOTE: script.js may still reference the removed signup elements
+       (signupForm, signupView, su* fields, [data-go]). Remove that code there too,
+       or it can throw errors and break the login form. -->
+  <script src="script.js"></script>
+</body>
+
+</html>

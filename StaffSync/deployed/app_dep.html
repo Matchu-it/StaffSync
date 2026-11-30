@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deployed Applicants — StaffSync</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../admin/admin.css">
+    <link rel="stylesheet" href="app_dep.css">
+</head>
+<body>
+    <label>
+        <input type="checkbox" id="check">
+        <div class="toggle">
+            <span class="top_line common"></span>
+            <span class="middle_line common"></span>
+            <span class="bottom_line common"></span>
+        </div>
+        <div class="sidebar">
+            <div class="logo">
+                <a href="../admin/adminDash.html" target="_self">
+                    <img src="../images/StaffSync Logo.png" alt="StaffSync" title="StaffSync" width="260">
+                </a>
+            </div>
+            <ul>
+                <li><a href="../admin/adminDash.html" class="home-link">Home</a></li>
+                <li><a href="../applicants/applicants.html" class="nav-link">Applicants</a></li>
+                <li><a href="#" class="nav-link">Employees</a></li>
+                <li><a href="app_dep.html" class="nav-link active">Deployed Applicants</a></li>
+                <li><a href="#" class="nav-link">Active Job Vacancies</a></li>
+                <li><a href="#" class="nav-link">Applications</a></li>
+                <li><a href="../register/register.html" class="nav-link">Register An Account</a></li>
+                <li><a href="../admin/logout.php" class="nav-link">Log out</a></li>
+            </ul>
+        </div>
+    </label>
+
+    <main class="container-fluid dashboard-main">
+        <div class="row g-4">
+            <div class="col-12">
+                <div class="deployed-card">
+                    <div class="deployed-header">
+                        <div>
+                            <h1>Deployed Applicants</h1>
+                            <p class="subtitle">Applicants currently marked as deployed</p>
+                        </div>
+                        <div class="deployed-badge">
+                            <span>Total Deployed</span>
+                            <strong id="deployedCount">–</strong>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle deployed-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Full Name</th>
+                                    <th>Email</th>
+                                    <th>Status</th>
+                                    <th>Created At</th>
+                                </tr>
+                            </thead>
+                            <tbody id="deployedTableBody">
+                                <tr>
+                                    <td colspan="5" class="text-center py-4">Loading deployed applicants…</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="app_dep.js"></script>
+</body>
+</html>
